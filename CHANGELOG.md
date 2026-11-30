@@ -9,6 +9,8 @@ for reference and light maintenance; the upstream rewrite lives at
 
 ## [Unreleased]
 
+- CI: nightly journeys use the shared kit revision that runs tests and issue filing in separate jobs (nitsuah/.github#466).
+
 ### Added
 - Project docs: `CHANGELOG.md`, `TASKS.md`, `ROADMAP.md` and `FEATURES.md`, written from the code.
 - `promo/spots.json`, the feature ledger the nightly journeys tag against.
