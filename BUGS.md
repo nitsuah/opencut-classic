@@ -1,5 +1,5 @@
 # Bugs
 
-> Generated from open `bot:journey` / `bot:review` issues in [nitsuah/opencut-classic](https://github.com/nitsuah/opencut-classic/issues). Don’t edit this file by hand: fix or close the issue. Updated 2026-11-29 by [the nightly journey run](https://github.com/nitsuah/opencut-classic/actions/runs/46234919266).
+> Generated from open `bot:journey` / `bot:review` issues in [nitsuah/opencut-classic](https://github.com/nitsuah/opencut-classic/issues). Don’t edit this file by hand: fix or close the issue. Updated 2026-11-30 by [the nightly journey run](https://github.com/nitsuah/opencut-classic/actions/runs/46370163030).
 
 No open bot issues. 🎉
